@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#10382f">
+<title>CATLIN · Uitgeversstudio</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon-192.png">
+<link rel="stylesheet" href="/style-ff73f01b22c0752e3535.css">
+<script type="module" src="/app-551e9ae1d5c31c120ff7.js"></script>
+</head>
+<body>
+<header><img src="/icon-192.png" alt="" width="42" height="42"><strong>CATLIN</strong>
+<a href="https://www.perfectcoverradio.com/">Terug naar APCR ↗</a></header>
+<main>
+<p id="trial"><strong>Proefversie · alleen testsleutels.</strong> Probeer hier gerust alles uit. Wat je nu ondertekent, telt nog niet als echte CATLIN-handtekening.</p>
+<p class="label">Uitgeversstudio</p>
+<h1>Onderteken je muziek</h1>
+<p>Je bestanden blijven op dit apparaat. Een handtekening koppelt je verklaring aan de opname. APCR beoordeelt de rechten apart.</p>
+<details><summary>CATLIN installeren</summary>
+<p>Open in Chrome of Edge op Windows het browsermenu en kies de optie om deze site als app te installeren. Je kunt ook gewoon hier verder werken.</p>
+<button hidden id="install">App installeren</button></details>
+<p id="status" role="status">Open https://catlin.perfectcoverradio.com/ in een actuele Chrome of Edge op een computer. Controleer je verbinding als dit bericht blijft staan.</p>
+<section id="setup" hidden>
+<h2>1. Uitgeversidentiteit</h2>
+<p>Bewaar je herstelbestand en code apart. Je hebt beide nodig bij iedere nieuwe sessie. Zonder beide is herstel onmogelijk.</p>
+<button id="create">Nieuwe identiteit maken</button>
+<button id="restore" class="light">Identiteit herstellen</button>
+</section>
+<section hidden id="unlock">
+<h2 id="unlockTitle">Identiteit herstellen</h2>
+<div id="save" hidden>
+<p>Bewaar dit bestand in je eigen privéopslag. Bewaar de code apart, bijvoorbeeld in een wachtwoordmanager. Deel geen van beide met APCR.</p>
+<button id="download">Herstelbestand opslaan</button>
+<label>Herstelcode<input id="code" readonly autocomplete="off"></label>
+<button id="copy" class="light" type="button">Herstelcode kopiëren</button>
+<p>Kies nu het opgeslagen bestand en plak de apart bewaarde code om je reservekopie te controleren.</p>
+</div>
+<label>Herstelbestand<input type="file" id="backup" accept=".json"></label>
+<label>Herstelcode plakken<input type="password" id="pass" autocomplete="off" spellcheck="false"></label>
+<button id="verify">Herstel controleren</button>
+<button id="cancel" class="light">Annuleren</button>
+</section>
+<section hidden id="active">
+<h2>1. Identiteit gecontroleerd</h2>
+<p id="info"></p>
+<button id="register">Publieke sleutel opslaan</button>
+<button id="rotate" class="light">Vervangende sleutel maken</button>
+<button id="lock" class="light">Vergrendelen</button>
+<p>Registreer je publieke sleutel via een onafhankelijk gecontroleerd kanaal. Laat bij vervanging de oude sleutel intrekken. Een nieuwe sleutel wordt niet automatisch vertrouwd.</p>
+</section>
+<section hidden id="album">
+<h2>2. Album ondertekenen</h2>
+<p>Je ondertekent alle tracks in één keer. De bestanden blijven op je computer.</p>
+<label>WAV-bestanden · kies alle tracks tegelijk<input type="file" id="audio" accept=".wav,audio/wav" multiple></label>
+<div id="tracks"></div>
+<label>Naam van het album of de set<input id="title" maxlength="160"></label>
+<label>Maker<input id="maker" maxlength="160"></label>
+<label>Wat mag er met deze tracks?<textarea id="terms" maxlength="2000" rows="4" placeholder="Bijvoorbeeld: APCR mag deze tracks laten horen op ARFM. Alle andere rechten blijven bij de maker."></textarea></label>
+<button id="preview">Controleren</button>
+<div hidden id="review"><h3>Dit ga je ondertekenen</h3><div id="summary"></div>
+<details><summary>Technische gegevens</summary><pre id="statement"></pre></details>
+<button id="sign">Album ondertekenen</button></div>
+</section>
+</main></body></html>
