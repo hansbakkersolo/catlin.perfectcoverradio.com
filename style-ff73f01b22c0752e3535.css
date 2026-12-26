@@ -1,0 +1,22 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f5ec; color: #10382f; font: 1.05rem/1.55 system-ui, sans-serif }
+header { display: flex; gap: .8rem; align-items: center; padding: 1rem 5%; background: #10382f; color: white; letter-spacing: .12em }
+header a { margin-left: auto; font-size: .92rem; color: #cdff95; letter-spacing: normal }
+main { width: min(94%, 46rem); margin: 3rem auto 6rem; overflow-wrap: anywhere }
+h1, h2 { line-height: 1.12; letter-spacing: -.04em; margin: .4em 0 }
+h1 { font-size: clamp(2.2rem, 7vw, 3.75rem) }
+.label { text-transform: uppercase; font-weight: 700; font-size: .85rem; letter-spacing: .16em }
+section { padding: clamp(1rem, 4vw, 2rem); background: white; border-radius: 1rem; margin-top: 1rem; border: 1px solid #d6dfd4 }
+summary, button { cursor: pointer; font-weight: 650 }
+button, input, textarea { font: inherit; border-radius: .55rem; padding: .8rem; margin: .35rem 0 }
+button { background: #10382f; font-weight: 650; color: white; border: 0; padding-inline: 1rem }
+button:hover { background: #266751; color: white }
+button:disabled { opacity: .6 }
+.light { color: #10382f; background: #e7f2eb }
+label { display: block; font-weight: 600; margin-top: 1rem }
+input, textarea { width: 100%; font-weight: 400; border: 1px solid #82978a }
+#status, pre { background: #e0f6ca; padding: 1rem; border-radius: .55rem; white-space: pre-wrap }
+pre, #hash, #info { font-size: .92rem; overflow-wrap: anywhere }
+#trial { background: #ffe9a8; padding: 1rem; border-radius: .55rem }
+#tracks label { font-size: .92rem }
+#summary li { margin: .3rem 0 }
